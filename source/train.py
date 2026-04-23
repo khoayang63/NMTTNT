@@ -15,6 +15,8 @@ def main():
     model.train(train_loader, test_loader, epochs=config.epochs, lr=config.learning_rate, lmbda=config.lmbda)
 
     os.makedirs(os.path.dirname(config.save_model_path), exist_ok=True)
+    model.save(config.save_model_path)
+    print(f"Model đã được lưu tại: {config.save_model_path}")
 
 
 if __name__ == "__main__":

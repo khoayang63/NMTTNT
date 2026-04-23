@@ -2,11 +2,11 @@
 # DATA PATH
 # =========================
 
-train_images_path = "./dataset/mnist/train-images.idx3-ubyte"
-train_labels_path = "./dataset/mnist/train-labels.idx1-ubyte"
+train_images_path = "./source/dataset/mnist/train-images.idx3-ubyte"
+train_labels_path = "./source/dataset/mnist/train-labels.idx1-ubyte"
 
-test_images_path  = "./dataset/mnist/t10k-images.idx3-ubyte"
-test_labels_path  = "./dataset/mnist/t10k-labels.idx1-ubyte"
+test_images_path  = "./source/dataset/mnist/t10k-images.idx3-ubyte"
+test_labels_path  = "./source/dataset/mnist/t10k-labels.idx1-ubyte"
 
 
 # =========================
@@ -45,5 +45,5 @@ lmbda = 5.0    # L2 regularization strength
 # SAVE MODEL
 # =========================
 
-save_model_path = "./save/mnist_model.npz"
-check_point_dir = "./save/checkpoints"
+save_model_path = "./source/save/mnist_model.npz"
+check_point_dir = "./source/save/checkpoints"
