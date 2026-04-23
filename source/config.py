@@ -45,5 +45,5 @@ lmbda = 5.0    # L2 regularization strength
 # SAVE MODEL
 # =========================
 
-save_model_path = "./save/mnist_model.npz"
-check_point_dir = "./save/checkpoints"
+save_model_path = "./source/save/mnist_model.npz"
+check_point_dir = "./source/save/checkpoints"
