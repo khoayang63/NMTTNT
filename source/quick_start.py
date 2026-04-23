@@ -13,7 +13,7 @@ import numpy as np
 
 def print_menu():
     """In menu hướng dẫn"""
-    os.system('cls' if os.name == 'nt' else 'clear')  # Clear screen
+    # os.system('cls' if os.name == 'nt' else 'clear')  # Clear screen
     
     print("\n" + "="*70)
     print("  🎯 CHƯƠNG TRÌNH DỰ ĐOÁN CHỮSỐ MNIST - HƯỚNG DẪN NHANH")
