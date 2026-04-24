@@ -5,6 +5,7 @@ import os
 # =========================
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_ROOT = os.path.dirname(ROOT_DIR)
 DATA_DIR = os.path.join(ROOT_DIR, "dataset", "mnist")
 
 train_images_path = os.path.join(DATA_DIR, "train-images.idx3-ubyte")
@@ -43,10 +44,10 @@ shuffle = True
 # =========================
 
 use_l1 = False
-l1_lambda = 0.0  # L1 regularization strength
+l1_lambda = 0.01  # L1 regularization strength
 
 use_l2 = True
-lmbda = 5.0    # L2 regularization strength
+lmbda = 0.1    # L2 regularization strength
 
 use_dropout = False
 # One dropout rate per hidden layer in sizes. For config.sizes = [784, 128, 64, 10], there are 2 hidden layers.
@@ -57,5 +58,5 @@ dropout_rates = [0.2, 0.2]
 # SAVE MODEL
 # =========================
 
-save_model_path = "./source/save/mnist_model.npz"
-check_point_dir = "./source/save/checkpoints"
+save_model_path = os.path.join(PROJECT_ROOT, "save", "mnist_model.npz")
+check_point_dir = os.path.join(PROJECT_ROOT, "save", "checkpoints")

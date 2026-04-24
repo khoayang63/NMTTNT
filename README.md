@@ -46,7 +46,6 @@ pip install -r requirements.txt
 ### 2️⃣ Huấn Luyện Model (nếu chưa train)
 
 ```bash
-cd source
 python train.py
 ```
 
@@ -55,7 +54,6 @@ python train.py
 ### 3️⃣ Dự Đoán Chữ Số - CHÍNH THỨC! 🎯
 
 ```bash
-cd source
 python predict.py
 ```
 
